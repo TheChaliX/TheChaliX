@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284">
+<defs>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#B8F5D0" stop-opacity=".16"/><stop offset="1" stop-color="#B8F5D0" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="283" rx="14" fill="#13141A" stroke="#24262D"/>
+
+<text x="40" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="1">01</text>
+<text x="72" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="2">SOBRE MÍ</text>
+<text x="160.56" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="1">/ About me</text>
+<line x1="40" y1="62" x2="860" y2="62" stroke="#24262D"/>
+<text x="40" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#F2F4F3" text-anchor="start" letter-spacing="0">Estudio la Tecnicatura Superior en Desarrollo de Software en Santa Fe:</text>
+<text x="40" y="132" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#F2F4F3" text-anchor="start" letter-spacing="0">terminé 2º año y paso a 3º. Me gusta llevar los proyectos hasta que alguien</text>
+<text x="40" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#F2F4F3" text-anchor="start" letter-spacing="0">los usa: hoy tengo un sistema de stock en prueba en un comercio real</text>
+<text x="40" y="188" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#F2F4F3" text-anchor="start" letter-spacing="0">y un turnero de canchas para clubes en desarrollo.</text>
+<text x="40" y="232" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="0">Software development student (2nd year done). I like shipping things people use:</text>
+<text x="40" y="252" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="0">a stock system piloting at a real shop and a court booking system for clubs.</text>
+
+</svg>

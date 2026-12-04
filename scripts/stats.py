@@ -12,8 +12,8 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "
 IGNORE_LANGS = {"Roff"}  # lenguajes que no querés mostrar
 
 W = 900
-CARD, BG, INK, MUTED, LINE, ACC = "#10161D", "#0D1117", "#E6EAE7", "#8B949E", "#232B34", "#3FB27F"
-GREENS = ["#1A2620", "#1F5A40", "#2C8A5E", "#3FB27F", "#7FD8A9"]
+CARD, BG, INK, MUTED, LINE, ACC = "#13141A", "#0B0B10", "#F2F4F3", "#A9AEB5", "#24262D", "#B8F5D0"
+GREENS = ["#1E2027", "#2F5240", "#5E9C7A", "#8FD1AC", "#B8F5D0"]
 SANS = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
 
@@ -64,7 +64,7 @@ def t(x, y, s, size=15, fill=INK, w=400, mono=False, anchor="start", ls=0):
 
 def render(d):
     H = 430
-    o = t(40, 46, "07", 12, ACC, 600, True, ls=1) + t(72, 46, "ESTADÍSTICAS", 12, INK, 600, True, ls=2)
+    o = t(40, 46, "08", 12, ACC, 600, True, ls=1) + t(72, 46, "ESTADÍSTICAS", 12, INK, 600, True, ls=2)
     o += t(214, 46, "/ GitHub stats", 12, MUTED, 400, True, ls=1)
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%d/%m/%Y")
     o += t(W - 40, 46, f"actualizado {stamp}" if d else "se actualiza solo cada día", 11, MUTED, 400, True, anchor="end")

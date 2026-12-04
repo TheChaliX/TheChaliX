@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="296" viewBox="0 0 900 296">
+<defs>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#B8F5D0" stop-opacity=".16"/><stop offset="1" stop-color="#B8F5D0" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="295" rx="14" fill="#13141A" stroke="#24262D"/>
+
+<text x="40" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="1">06</text>
+<text x="72" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="2">FORMACIÓN</text>
+<text x="169.88" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="1">/ Education &amp; experience</text>
+<line x1="40" y1="62" x2="860" y2="62" stroke="#24262D"/>
+<text x="40" y="106" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="0">2025 – hoy</text>
+<text x="170" y="106" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="0">Técnico Superior en Desarrollo de Software</text>
+<text x="170" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="0">Instituto de Educación Superior, Santa Fe · 2º año completo, pasando a 3º</text>
+<line x1="170" y1="146" x2="860" y2="146" stroke="#24262D" stroke-dasharray="2 4"/>
+<text x="40" y="170" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="0">2022 – 2023</text>
+<text x="170" y="170" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="0">Atención al cliente · Librería Chalita</text>
+<text x="170" y="192" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="0">San Carlos Centro · pedidos, registro de ventas y control de stock con Excel</text>
+<line x1="170" y1="210" x2="860" y2="210" stroke="#24262D" stroke-dasharray="2 4"/>
+<text x="40" y="234" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="0">2017 – 2021</text>
+<text x="170" y="234" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="0">Bachillerato en Economía y Administración</text>
+<text x="170" y="256" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="0">Colegio Corazón de Jesús</text>
+
+</svg>

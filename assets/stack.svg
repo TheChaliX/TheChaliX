@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="258" viewBox="0 0 900 258">
+<defs>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#B8F5D0" stop-opacity=".16"/><stop offset="1" stop-color="#B8F5D0" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity=".035"/></pattern>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="257" rx="14" fill="#13141A" stroke="#24262D"/>
+
+<text x="40" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#B8F5D0" text-anchor="start" letter-spacing="1">02</text>
+<text x="72" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F2F4F3" text-anchor="start" letter-spacing="2">TECNOLOGÍAS</text>
+<text x="188.51999999999998" y="46" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#A9AEB5" text-anchor="start" letter-spacing="1">/ Stack</text>
+<line x1="40" y1="62" x2="860" y2="62" stroke="#24262D"/>
+<text x="40" y="104" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#A9AEB5" text-anchor="start" letter-spacing="1">lenguajes</text>
+<rect x="170" y="86" width="99" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="219.4" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Java (POO)</text>
+<rect x="276.8" y="86" width="99" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="326.20000000000005" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">JavaScript</text>
+<rect x="383.6" y="86" width="99" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="433.0" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">HTML y CSS</text>
+<rect x="490.40000000000003" y="86" width="48" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="514.32" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">SQL</text>
+<text x="40" y="144" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#A9AEB5" text-anchor="start" letter-spacing="1">frontend</text>
+<rect x="170" y="126" width="62" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="201.2" y="144" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">React</text>
+<rect x="240.4" y="126" width="113" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="297.08000000000004" y="144" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Tailwind CSS</text>
+<rect x="361.76" y="126" width="164" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="443.92" y="144" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">React Native · Expo</text>
+<text x="40" y="184" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#A9AEB5" text-anchor="start" letter-spacing="1">datos</text>
+<rect x="170" y="166" width="150" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="244.88" y="184" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">PostgreSQL (Neon)</text>
+<rect x="327.76" y="166" width="84" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="369.88" y="184" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Supabase</text>
+<rect x="420.0" y="166" width="150" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="494.88" y="184" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Modelado de datos</text>
+<text x="40" y="224" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#A9AEB5" text-anchor="start" letter-spacing="1">herramientas</text>
+<rect x="170" y="206" width="113" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="226.68" y="224" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Git y GitHub</text>
+<rect x="291.36" y="206" width="70" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="326.20000000000005" y="224" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Vercel</text>
+<rect x="369.04" y="206" width="142" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="440.28000000000003" y="224" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Cloudflare Pages</text>
+<rect x="519.52" y="206" width="70" height="26" rx="13" fill="#0B0B10" stroke="#24262D"/>
+<text x="554.36" y="224" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F2F4F3" text-anchor="middle" letter-spacing="0">Trello</text>
+
+</svg>
